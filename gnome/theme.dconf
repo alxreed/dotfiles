@@ -29,10 +29,3 @@ enable-active-window=true
 mouse-sensitive=true
 mouse-sensitive-fullscreen-window=true
 hot-corner=true
-
-# Même barre sur tous les écrans, sans toucher aux workspaces ni à la vue d'ensemble
-[org/gnome/shell/extensions/multi-monitors-bar]
-show-indicator=false
-force-workspaces-on-all-displays=false
-show-overview-on-extended-monitors=false
-enable-blur-my-shell=false
