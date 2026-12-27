@@ -4,5 +4,5 @@ adw-gtk-theme
 zafiro-icon-theme
 papirus-icon-theme
 bibata-cursor-theme
-ttf-firacode
+ttf-fira-code
 ttf-firacode-nerd
