@@ -21,3 +21,11 @@ running-indicator-style='DOTS'
 
 [org/gnome/shell/extensions/user-theme]
 name='Moebius'
+
+# Barre cachée quand la fenêtre active la touche, réaffichée par la souris en haut
+[org/gnome/shell/extensions/hidetopbar]
+enable-intellihide=true
+enable-active-window=true
+mouse-sensitive=true
+mouse-sensitive-fullscreen-window=true
+hot-corner=true
