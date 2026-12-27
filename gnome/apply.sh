@@ -14,6 +14,8 @@ gsettings set org.gnome.desktop.background picture-uri-dark "$wallpaper"
 
 # Rendu à plat : pas de flou, le shell garde l'anthracite natif de GNOME
 gnome-extensions disable blur-my-shell@aunetx
+# Hide Top Bar vient de https://extensions.gnome.org/extension/545/hide-top-bar/
+gnome-extensions enable hidetopbar@mathieu.bidon.ca || echo "Hide Top Bar n'est pas installée"
 gnome-extensions enable user-theme@gnome-shell-extensions.gcampax.github.com
 gnome-extensions enable auto-move-windows@gnome-shell-extensions.gcampax.github.com
 echo "Config GNOME appliquée."
