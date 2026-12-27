@@ -16,8 +16,8 @@ gsettings set org.gnome.desktop.background picture-uri-dark "$wallpaper"
 gnome-extensions disable blur-my-shell@aunetx
 # Hide Top Bar vient de https://extensions.gnome.org/extension/545/hide-top-bar/
 gnome-extensions enable hidetopbar@mathieu.bidon.ca || echo "Hide Top Bar n'est pas installée"
-# Top Bar All Monitors vient de https://extensions.gnome.org/extension/10094/top-bar-all-monitors/
-gnome-extensions enable topbar-all-monitors@fa8i.github.io || echo "Top Bar All Monitors n'est pas installée"
+# Multi Monitor Bar vient de https://extensions.gnome.org/extension/8773/multi-monitor-bar/
+gnome-extensions enable multi-monitors-bar@frederykabryan || echo "Multi Monitor Bar n'est pas installée"
 gnome-extensions enable user-theme@gnome-shell-extensions.gcampax.github.com
 gnome-extensions enable auto-move-windows@gnome-shell-extensions.gcampax.github.com
 echo "Config GNOME appliquée."

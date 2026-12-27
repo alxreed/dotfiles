@@ -3,8 +3,7 @@
 
 /* Barre transparente, trois îlots arrondis : gauche, horloge, droite */
 #panel { background-color: transparent; height: 2.7em; }
-#panelLeft, #panelCenter, #panelRight,
-.topbar-all-monitors-panel-box #panel > StButton {
+#panelLeft, #panelCenter, #panelRight {
   background-color: {{ base }};
   border-radius: 999px;
   margin: 4px 8px;
