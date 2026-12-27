@@ -1,14 +1,16 @@
 // Thème claude-desktop-extra (palette : theme/moebius.toml, en triplets HSL ici car
 // le format l'exige). Mode sombre seulement ; le mode clair reste celui de Claude.
+// --bg-100 = panneau principal : un peu sous « base », car l'app ajoute un voile clair
+// d'environ 2 % ; à l'écran on retombe sur la couleur du terminal.
 {
   "name": "Moebius",
   "dark": {
-    "--bg-000": "227 14.3% 24.7%",
-    "--bg-100": "226 15.3% 21.8%",
-    "--bg-200": "228 14.9% 19.8%",
-    "--bg-300": "227 14.6% 18.8%",
-    "--bg-400": "227 15.2% 18.0%",
-    "--bg-500": "225 15.4% 15.3%",
+    "--bg-000": "226 15.3% 21.8%",
+    "--bg-100": "227 16.7% 16.5%",
+    "--bg-200": "226 16.5% 15.5%",
+    "--bg-300": "225 15.8% 14.9%",
+    "--bg-400": "225 16.2% 14.5%",
+    "--bg-500": "224 16.9% 12.7%",
     "--text-000": "345 23.1% 89.8%",
     "--text-100": "345 23.1% 89.8%",
     "--text-200": "273 8.9% 80.2%",
