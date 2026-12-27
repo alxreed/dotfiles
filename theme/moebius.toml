@@ -3,14 +3,14 @@
 # Après modification : bombadil link -p arch
 
 # Fonds gris ardoise (ombres et collines)
-base = "#393d4c"
-surface = "#434859"
-overlay = "#50566a"
-muted = "#a3a9bc"
+base = "#272a35"
+surface = "#2f3340"
+overlay = "#3b404f"
+muted = "#9298ac"
 
 # Textes (feuillage rose pâle, brume)
-text = "#f1e6e9"
-subtext = "#c5cbd7"
+text = "#ebdfe2"
+subtext = "#b9c0cd"
 
 # Accent : bleu du ciel (le shell GNOME utilise « slate », sa teinte la plus proche)
 accent = "#6d86b8"
