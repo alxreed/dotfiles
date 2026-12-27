@@ -1,4 +1,4 @@
-# Apparence : anthracite, à plat, sans flou (palette : theme/moebius.toml)
+# Apparence : gris ardoise, à plat, sans flou (palette : theme/moebius.toml)
 # Appliquer avec : gnome/apply.sh
 
 [org/gnome/desktop/interface]
@@ -14,8 +14,10 @@ picture-options='zoom'
 
 [org/gnome/shell/extensions/dash-to-dock]
 transparency-mode='FIXED'
-background-opacity=1.0
-custom-background-color=true
-background-color='#17171b'
+background-opacity=0.0
+custom-background-color=false
 dash-max-icon-size=40
 running-indicator-style='DOTS'
+
+[org/gnome/shell/extensions/user-theme]
+name='Moebius'

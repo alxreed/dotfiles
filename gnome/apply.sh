@@ -14,5 +14,6 @@ gsettings set org.gnome.desktop.background picture-uri-dark "$wallpaper"
 
 # Rendu à plat : pas de flou, le shell garde l'anthracite natif de GNOME
 gnome-extensions disable blur-my-shell@aunetx
+gnome-extensions enable user-theme@gnome-shell-extensions.gcampax.github.com
 gnome-extensions enable auto-move-windows@gnome-shell-extensions.gcampax.github.com
 echo "Config GNOME appliquée."

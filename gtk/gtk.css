@@ -19,3 +19,12 @@
 @define-color popover_fg_color {{ text }};
 @define-color dialog_bg_color {{ surface }};
 @define-color dialog_fg_color {{ text }};
+
+/* Fenêtres à angles droits (menus et popovers gardent leurs arrondis) */
+window.csd:not(.popup),
+window.csd:not(.popup) decoration,
+window.csd:not(.popup) decoration-overlay,
+window.csd:not(.popup) .titlebar,
+window.csd:not(.popup) headerbar {
+  border-radius: 0;
+}
