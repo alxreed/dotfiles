@@ -1,8 +1,17 @@
 /* Style GNOME d'origine, seule la barre du haut change (palette : theme/moebius.toml) */
 @import url("resource:///org/gnome/shell/theme/gnome-shell-dark.css");
 
-#panel { background-color: {{ base }}; }
-#panel:overview { background-color: transparent; }
+/* Barre transparente, trois îlots arrondis : gauche, horloge, droite */
+#panel { background-color: transparent; height: 2.7em; }
+#panelLeft, #panelCenter, #panelRight {
+  background-color: {{ base }};
+  border-radius: 999px;
+  margin: 4px 8px;
+}
+#panel.unlock-screen #panelLeft, #panel.unlock-screen #panelCenter, #panel.unlock-screen #panelRight {
+  background-color: transparent;
+}
+
 #panel .panel-button { color: {{ subtext }}; }
 #panel .panel-button.clock-display { color: {{ text }}; }
 #panel .panel-button#panelActivities .workspace-dot { background-color: {{ blue }}; }
