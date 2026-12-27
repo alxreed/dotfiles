@@ -44,7 +44,7 @@
 | `gnome/settings/appearance.dconf` | ce qui se règle dans GNOME Tweaks : thème, icônes, curseur, polices, boutons de fenêtre |
 | `gnome/settings/workspaces.dconf` | 5 workspaces fixes, `Super+1…5` pour y aller, `Super+Shift+1…5` pour y envoyer la fenêtre |
 | `gnome/settings/system.dconf` | clavier, `Ctrl+Alt+T`, favoris du dock, alimentation |
-| `gnome/shell.css` | barre du haut en trois îlots (lié par bombadil) |
+| `gnome/shell.css` | barre du haut en trois îlots et fond des menus (appliqué par `theme/apply.sh`) |
 | `gnome/autostart/` | Firefox, Ghostty, Claude et Discord au démarrage (lié par bombadil) |
 
 Un réglage changé dans l'interface de GNOME n'est pas repris tout seul : `dconf watch /` affiche la clé à reporter dans `gnome/settings/`.
@@ -57,10 +57,12 @@ Palette unique : `theme/moebius.toml`, tirée de `pictures/wallpapers/moebius-nu
 | Ghostty | `terminals/ghostty/themes/moebius` |
 | Alacritty | `terminals/alacritty/themes/moebius.toml` |
 | Prompt | `zsh/starship.toml` (palette `moebius`) |
-| Applis GTK 3 et 4 | `gtk/gtk.css` |
+| Applis GTK 3 et 4 | `gtk/gtk.css` (couleurs, angles droits, pas d'ombre) |
 | Firefox | `firefox/user.js`, suit les couleurs GTK (nom du profil à adapter dans `bombadil.toml`) |
 | Claude Desktop | `claude/themes/moebius.jsonc`, activé par `theme/apply.sh` |
-| Barre GNOME | `gnome/shell.css` |
+| GNOME (barre, menus, notifications) | `gnome/shell.css` et `theme/gnome-shell.py`, qui reteinte le style de la version installée |
+
+Après une mise à jour majeure de GNOME, relancer `./theme/apply.sh`.
 
 À reporter à la main si la palette change : les fonds de `claude/themes/moebius.jsonc` (triplets HSL) et l'accent GNOME (`accent-color`, liste fermée).
 

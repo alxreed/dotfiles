@@ -53,9 +53,6 @@ neofetch = { source = "neofetch/arch", target = ".config/neofetch" }
 gtk3 = { source = "gtk/gtk.css", target = ".config/gtk-3.0/gtk.css" }
 gtk4 = { source = "gtk/gtk.css", target = ".config/gtk-4.0/gtk.css" }
 
-# GNOME Shell theme (top bar only), loaded by the User Themes extension
-gnome_shell = { source = "gnome/shell.css", target = ".local/share/themes/Moebius/gnome-shell/gnome-shell.css" }
-
 # Firefox follows the GTK colors (default theme required; profile name is machine-specific)
 firefox_user = { source = "firefox/user.js", target = ".mozilla/firefox/97tno5fk.default-release/user.js" }
 

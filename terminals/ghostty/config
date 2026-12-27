@@ -3,6 +3,8 @@ theme = moebius
 window-padding-x = 24
 window-padding-y = 20
 window-padding-balance = true
+# Pas d'ombre sous la barre de titre
+gtk-toolbar-style = flat
 {% endif %}
 
 # Font
