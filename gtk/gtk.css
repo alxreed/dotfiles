@@ -29,11 +29,12 @@ window.csd:not(.popup) headerbar {
   border-radius: 0;
 }
 
-/* Fenêtres sans ombre, un simple filet autour. L'étendue transparente garde
+/* Fenêtres sans ombre ni contour. L'étendue transparente garde
    la zone de redimensionnement à la souris. (window : GTK 4, decoration : GTK 3) */
 window.csd:not(.popup):not(.maximized):not(.fullscreen),
 window.csd:not(.popup):not(.maximized):not(.fullscreen) decoration,
 window.csd:not(.popup):not(.maximized):not(.fullscreen):backdrop,
 window.csd:not(.popup):not(.maximized):not(.fullscreen) decoration:backdrop {
-  box-shadow: 0 0 0 1px {{ overlay }}, 0 0 0 20px transparent;
+  box-shadow: 0 0 0 20px transparent;
+  outline: none;
 }
