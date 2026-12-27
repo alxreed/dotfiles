@@ -1,0 +1,30 @@
+# Réglages des extensions listées dans extensions.txt
+
+# Dock transparent en bas, sur tous les écrans
+[org/gnome/shell/extensions/dash-to-dock]
+dock-position='BOTTOM'
+multi-monitor=true
+height-fraction=0.9
+dash-max-icon-size=40
+show-apps-at-top=true
+running-indicator-style='DOTS'
+transparency-mode='FIXED'
+background-opacity=0.0
+custom-background-color=false
+hot-keys=false
+
+# Barre cachée quand la fenêtre active la touche, réaffichée par la souris en haut
+[org/gnome/shell/extensions/hidetopbar]
+enable-intellihide=true
+enable-active-window=true
+mouse-sensitive=true
+mouse-sensitive-fullscreen-window=true
+hot-corner=true
+
+# Thème de la barre du haut (gnome/shell.css)
+[org/gnome/shell/extensions/user-theme]
+name='Moebius'
+
+# Une app par workspace
+[org/gnome/shell/extensions/auto-move-windows]
+application-list=['firefox.desktop:1', 'com.mitchellh.ghostty.desktop:2', 'com.anthropic.Claude.desktop:3', 'discord.desktop:4', 'jetbrains-idea.desktop:5']

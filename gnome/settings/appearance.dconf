@@ -1,0 +1,16 @@
+# Apparence : gris ardoise, à plat (couleurs : theme/moebius.toml, barre : gnome/shell.css)
+# Le fond d'écran est réglé par apply.sh, car son chemin dépend de $HOME
+
+[org/gnome/desktop/interface]
+accent-color='slate'
+color-scheme='prefer-dark'
+gtk-theme='adw-gtk3-dark'
+icon-theme='zafiro-dark'
+cursor-theme='Bibata-Modern-Classic'
+clock-show-weekday=true
+
+[org/gnome/desktop/background]
+picture-options='zoom'
+
+[org/gnome/desktop/wm/preferences]
+button-layout='appmenu:minimize,maximize,close'

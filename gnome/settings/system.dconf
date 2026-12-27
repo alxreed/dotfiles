@@ -1,0 +1,28 @@
+# Clavier, raccourcis d'apps, favoris du dock, alimentation
+
+[org/gnome/desktop/input-sources]
+sources=[('xkb', 'fr')]
+
+[org/gnome/shell]
+favorite-apps=['org.gnome.Nautilus.desktop', 'firefox.desktop', 'com.mitchellh.ghostty.desktop', 'com.anthropic.Claude.desktop', 'ai.opencode.desktop.desktop', 'discord.desktop']
+
+# Ctrl+Alt+T ouvre Ghostty
+[org/gnome/settings-daemon/plugins/media-keys]
+custom-keybindings=['/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0/']
+
+[org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0]
+name='ghostty'
+command='ghostty'
+binding='<Control><Alt>t'
+
+# Pas d'écran noir ni de mise en veille automatique sur secteur
+[org/gnome/desktop/session]
+idle-delay=uint32 0
+
+[org/gnome/settings-daemon/plugins/power]
+power-button-action='suspend'
+sleep-inactive-ac-type='nothing'
+
+# Laisse 60 s à une app figée avant de proposer de la fermer
+[org/gnome/mutter]
+check-alive-timeout=uint32 60000

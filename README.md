@@ -34,14 +34,36 @@
 - [waybar](https://github.com/Alexays/Waybar)
 
 ### GNOME (profil arch)
-- 5 workspaces fixes : Firefox → 1, Ghostty → 2, Claude → 3, Discord → 4, IntelliJ → 5 (extension Auto Move Windows)
-- `Super+1…5` change de workspace, `Super+Shift+1…5` y envoie la fenêtre
-- Firefox, Ghostty, Claude et Discord au démarrage (`gnome/autostart`, liés fichier par fichier par `bombadil link -p arch`)
-- Workspaces, raccourcis et apparence : `./gnome/apply.sh` (dconf, non géré par bombadil)
-- Barre du haut cachée automatiquement : extension [Hide Top Bar](https://extensions.gnome.org/extension/545/hide-top-bar/), à installer à la main
+`./gnome/apply.sh` installe et active les extensions, puis charge les réglages (dconf, non géré par bombadil). Il peut être relancé sans risque.
+
+| Fichier | Contenu |
+|---|---|
+| `gnome/extensions.txt` | extensions activées et leur source (paquet pacman ou extensions.gnome.org) |
+| `gnome/settings/extensions.dconf` | réglages des extensions : dock, barre masquée, répartition des apps |
+| `gnome/settings/appearance.dconf` | accent, icônes, curseur, boutons de fenêtre |
+| `gnome/settings/workspaces.dconf` | 5 workspaces fixes, `Super+1…5` pour y aller, `Super+Shift+1…5` pour y envoyer la fenêtre |
+| `gnome/settings/system.dconf` | clavier, `Ctrl+Alt+T`, favoris du dock, alimentation |
+| `gnome/shell.css` | barre du haut en trois îlots (lié par bombadil) |
+| `gnome/autostart/` | Firefox, Ghostty, Claude et Discord au démarrage (lié par bombadil) |
+
+Un réglage changé dans l'interface de GNOME n'est pas repris tout seul : `dconf watch /` affiche la clé à reporter dans `gnome/settings/`.
 
 ### Thème Moebius (profil arch)
-- Palette unique : `theme/moebius.toml`, tirée de `pictures/wallpapers/moebius-nuit.png`
-- Changer une couleur : éditer la palette puis `bombadil link -p arch` (Ghostty, Alacritty, starship, GTK 3/4, barre GNOME, et Firefox via GTK)
-- Copies à reporter à la main : `gnome/theme.dconf` (accent) et `claude/themes/moebius.jsonc` (triplets HSL)
-- Claude Desktop : `"activeTheme": "moebius"` dans `~/.config/Claude/claude-desktop-extra.jsonc`, ou `Ctrl+Shift+T`
+Palette unique : `theme/moebius.toml`, tirée de `pictures/wallpapers/moebius-nuit.png`. Après un changement : `./theme/apply.sh`.
+
+| Appli | Fichier |
+|---|---|
+| Ghostty | `terminals/ghostty/themes/moebius` |
+| Alacritty | `terminals/alacritty/themes/moebius.toml` |
+| Prompt | `zsh/starship.toml` (palette `moebius`) |
+| Applis GTK 3 et 4 | `gtk/gtk.css` |
+| Firefox | `firefox/user.js`, suit les couleurs GTK (nom du profil à adapter dans `bombadil.toml`) |
+| Claude Desktop | `claude/themes/moebius.jsonc`, activé par `theme/apply.sh` |
+| Barre GNOME | `gnome/shell.css` |
+
+À reporter à la main si la palette change : les fonds de `claude/themes/moebius.jsonc` (triplets HSL) et l'accent GNOME (`accent-color`, liste fermée).
+
+### Nouvelle machine
+1. `bombadil install ~/code/alxreed/dotfiles`
+2. `./theme/apply.sh`
+3. `./gnome/apply.sh`

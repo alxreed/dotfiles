@@ -1,21 +1,37 @@
 #!/usr/bin/env bash
-# Applique la config GNOME (workspaces, auto-move, raccourcis, apparence).
-# Nécessite le paquet gnome-shell-extensions pour Auto Move Windows.
+# Applique la config GNOME : extensions (extensions.txt) puis réglages (settings/*.dconf).
+# Peut être relancé sans risque. À lancer après « bombadil link -p arch ».
 set -euo pipefail
 dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
-for f in workspaces theme; do
-  grep -v '^#' "$dir/$f.dconf" | dconf load /
+installed="$(gnome-extensions list)"
+packages=()
+while read -r uuid source; do
+  if ! grep -qxF "$uuid" <<<"$installed"; then
+    if [[ "$source" != ego ]]; then
+      packages+=("$source")
+      continue
+    fi
+    # GNOME demande une confirmation à l'écran ; l'appel peut renvoyer une erreur même si ça marche
+    echo "Installation de $uuid : confirmer à l'écran"
+    gdbus call --session --timeout 60 --dest org.gnome.Shell.Extensions \
+      --object-path /org/gnome/Shell/Extensions \
+      --method org.gnome.Shell.Extensions.InstallRemoteExtension "$uuid" &>/dev/null || true
+  fi
+  gnome-extensions enable "$uuid" || echo "Pas encore active : $uuid"
+done < <(grep -v '^#' "$dir/extensions.txt")
+
+for f in "$dir"/settings/*.dconf; do
+  grep -v '^#' "$f" | dconf load /
 done
 
 wallpaper="file://$HOME/Images/pictures/wallpapers/moebius-nuit.png"
 gsettings set org.gnome.desktop.background picture-uri "$wallpaper"
 gsettings set org.gnome.desktop.background picture-uri-dark "$wallpaper"
 
-# Rendu à plat : pas de flou, le shell garde l'anthracite natif de GNOME
-gnome-extensions disable blur-my-shell@aunetx
-# Hide Top Bar vient de https://extensions.gnome.org/extension/545/hide-top-bar/
-gnome-extensions enable hidetopbar@mathieu.bidon.ca || echo "Hide Top Bar n'est pas installée"
-gnome-extensions enable user-theme@gnome-shell-extensions.gcampax.github.com
-gnome-extensions enable auto-move-windows@gnome-shell-extensions.gcampax.github.com
+if ((${#packages[@]})); then
+  echo "Extensions manquantes. Lancer la commande ci-dessous, rouvrir la session, puis relancer ce script :"
+  echo "  sudo pacman -S --needed $(printf '%s\n' "${packages[@]}" | sort -u | tr '\n' ' ')"
+  exit 1
+fi
 echo "Config GNOME appliquée."

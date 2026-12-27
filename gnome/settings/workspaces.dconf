@@ -1,17 +1,11 @@
 # 5 workspaces fixes, une app par workspace, Super+N pour naviguer
-# Appliquer avec : gnome/apply.sh
+# Répartition des apps et hot-keys du dock : extensions.dconf
 
 [org/gnome/mutter]
 dynamic-workspaces=false
 
 [org/gnome/desktop/wm/preferences]
 num-workspaces=5
-
-[org/gnome/shell/extensions/auto-move-windows]
-application-list=['firefox.desktop:1', 'com.mitchellh.ghostty.desktop:2', 'com.anthropic.Claude.desktop:3', 'discord.desktop:4', 'jetbrains-idea.desktop:5']
-
-[org/gnome/shell/extensions/dash-to-dock]
-hot-keys=false
 
 [org/gnome/shell/keybindings]
 switch-to-application-1=@as []
