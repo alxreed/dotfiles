@@ -1,5 +1,8 @@
 {% if not "agicap" in profiles %}
-theme = noctalia
+theme = moebius
+window-padding-x = 24
+window-padding-y = 20
+window-padding-balance = true
 {% endif %}
 
 # Font

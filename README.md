@@ -37,4 +37,10 @@
 - 5 workspaces fixes : Firefox → 1, Ghostty → 2, Claude → 3, Discord → 4, IntelliJ → 5 (extension Auto Move Windows)
 - `Super+1…5` change de workspace, `Super+Shift+1…5` y envoie la fenêtre
 - Firefox, Ghostty, Claude et Discord au démarrage (`gnome/autostart`, liés fichier par fichier par `bombadil link -p arch`)
-- Workspaces et raccourcis : `./gnome/apply.sh` (dconf, non géré par bombadil)
+- Workspaces, raccourcis et apparence : `./gnome/apply.sh` (dconf, non géré par bombadil)
+
+### Thème Moebius (profil arch)
+- Palette unique : `theme/moebius.toml`, tirée de `pictures/wallpapers/moebius-nuit.png`
+- Changer une couleur : éditer la palette puis `bombadil link -p arch` (Ghostty, Alacritty, starship, GTK 3/4, et Firefox via GTK)
+- Copies à reporter à la main : `gnome/theme.dconf` (fond du dock, accent) et `claude/themes/moebius.jsonc` (triplets HSL)
+- Claude Desktop : `"activeTheme": "moebius"` dans `~/.config/Claude/claude-desktop-extra.jsonc`, ou `Ctrl+Shift+T`

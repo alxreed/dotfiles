@@ -1,0 +1,21 @@
+# Apparence : anthracite, à plat, sans flou (palette : theme/moebius.toml)
+# Appliquer avec : gnome/apply.sh
+
+[org/gnome/desktop/interface]
+accent-color='slate'
+color-scheme='prefer-dark'
+gtk-theme='adw-gtk3-dark'
+icon-theme='zafiro-dark'
+cursor-theme='Bibata-Modern-Classic'
+clock-show-weekday=true
+
+[org/gnome/desktop/background]
+picture-options='zoom'
+
+[org/gnome/shell/extensions/dash-to-dock]
+transparency-mode='FIXED'
+background-opacity=1.0
+custom-background-color=true
+background-color='#17171b'
+dash-max-icon-size=40
+running-indicator-style='DOTS'

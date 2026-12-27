@@ -1,5 +1,5 @@
 [general]
-import = ["themes/noctalia.toml"]
+import = ["themes/moebius.toml"]
 
 [env]
 TERM = "xterm-256color"

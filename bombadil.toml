@@ -1,6 +1,7 @@
 dotfiles_dir = "code/alxreed/dotfiles"
 
 [settings]
+vars = ["theme/moebius.toml"]
 
 [settings.dots]
 ghostty = { source = "terminals/ghostty", target = ".config/ghostty" }
@@ -47,6 +48,16 @@ neofetch = { source = "neofetch/ubuntu", target = ".config/neofetch" }
 [profiles.arch.dots]
 starship = { source = "zsh/starship.toml", target = ".config/starship.toml" }
 neofetch = { source = "neofetch/arch", target = ".config/neofetch" }
+
+# GTK 3/4 colors (palette: theme/moebius.toml)
+gtk3 = { source = "gtk/gtk.css", target = ".config/gtk-3.0/gtk.css" }
+gtk4 = { source = "gtk/gtk.css", target = ".config/gtk-4.0/gtk.css" }
+
+# Firefox follows the GTK colors (default theme required; profile name is machine-specific)
+firefox_user = { source = "firefox/user.js", target = ".mozilla/firefox/97tno5fk.default-release/user.js" }
+
+# Claude Desktop theme (activeTheme "moebius" in ~/.config/Claude/claude-desktop-extra.jsonc)
+claude_theme = { source = "claude/themes/moebius.jsonc", target = ".config/Claude/themes.d/moebius.jsonc" }
 
 # GNOME autostart (workspaces & shortcuts: gnome/apply.sh)
 autostart_firefox = { source = "gnome/autostart/firefox.desktop", target = ".config/autostart/firefox.desktop" }

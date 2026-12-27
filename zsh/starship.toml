@@ -1,4 +1,4 @@
-palette = "catppuccin_frappe"
+palette = "{% if "agicap" in profiles %}catppuccin_frappe{% else %}moebius{% endif %}"
 
 [aws]
 symbol = "  "
@@ -124,6 +124,17 @@ symbol = " "
 
 [spack]
 symbol = "🅢 "
+
+[palettes.moebius]
+red = "{{ red }}"
+green = "{{ green }}"
+yellow = "{{ yellow }}"
+blue = "{{ blue }}"
+purple = "{{ magenta }}"
+cyan = "{{ cyan }}"
+orange = "{{ orange }}"
+white = "{{ text }}"
+black = "{{ overlay }}"
 
 [palettes.catppuccin_mocha]
 rosewater = "#f5e0dc"
