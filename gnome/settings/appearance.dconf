@@ -1,4 +1,5 @@
 # Apparence : gris ardoise, à plat (couleurs : theme/moebius.toml, barre : gnome/shell.css)
+# Regroupe ce qui se règle dans GNOME Tweaks (Apparence, Polices, Fenêtres)
 # Le fond d'écran est réglé par apply.sh, car son chemin dépend de $HOME
 
 [org/gnome/desktop/interface]
@@ -7,10 +8,21 @@ color-scheme='prefer-dark'
 gtk-theme='adw-gtk3-dark'
 icon-theme='zafiro-dark'
 cursor-theme='Bibata-Modern-Classic'
+cursor-size=24
 clock-show-weekday=true
+font-name='Adwaita Sans 11'
+document-font-name='Adwaita Sans 12'
+monospace-font-name='Adwaita Mono 11'
+font-antialiasing='grayscale'
+font-hinting='slight'
+text-scaling-factor=1.0
 
 [org/gnome/desktop/background]
 picture-options='zoom'
 
 [org/gnome/desktop/wm/preferences]
 button-layout='appmenu:minimize,maximize,close'
+
+# Masque l'avis de Tweaks sur le déplacement des extensions
+[org/gnome/tweaks]
+show-extensions-notice=false

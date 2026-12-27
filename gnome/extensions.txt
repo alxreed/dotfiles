@@ -1,5 +1,5 @@
 # Extensions activées par apply.sh : <uuid> <source>
-# source = paquet pacman, ou « ego » pour extensions.gnome.org
+# source = paquet (dépôts officiels ou AUR), ou « ego » pour extensions.gnome.org
 appindicatorsupport@rgcjonas.gmail.com                          gnome-shell-extension-appindicator
 auto-move-windows@gnome-shell-extensions.gcampax.github.com     gnome-shell-extensions
 caffeine@patapon.info                                           gnome-shell-extension-caffeine

@@ -1,11 +1,15 @@
 #!/usr/bin/env bash
-# Applique la config GNOME : extensions (extensions.txt) puis réglages (settings/*.dconf).
+# Applique la config GNOME : paquets (packages.txt), extensions (extensions.txt), réglages (settings/*.dconf).
 # Peut être relancé sans risque. À lancer après « bombadil link -p arch ».
 set -euo pipefail
 dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 installed="$(gnome-extensions list)"
 packages=()
+while read -r package; do
+  pacman -Q "$package" &>/dev/null || packages+=("$package")
+done < <(grep -v '^#' "$dir/packages.txt")
+
 while read -r uuid source; do
   if ! grep -qxF "$uuid" <<<"$installed"; then
     if [[ "$source" != ego ]]; then
@@ -30,8 +34,8 @@ gsettings set org.gnome.desktop.background picture-uri "$wallpaper"
 gsettings set org.gnome.desktop.background picture-uri-dark "$wallpaper"
 
 if ((${#packages[@]})); then
-  echo "Extensions manquantes. Lancer la commande ci-dessous, rouvrir la session, puis relancer ce script :"
-  echo "  sudo pacman -S --needed $(printf '%s\n' "${packages[@]}" | sort -u | tr '\n' ' ')"
+  echo "Paquets manquants. Lancer la commande ci-dessous, rouvrir la session, puis relancer ce script :"
+  echo "  yay -S --needed $(printf '%s\n' "${packages[@]}" | sort -u | tr '\n' ' ')"
   exit 1
 fi
 echo "Config GNOME appliquée."
