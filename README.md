@@ -57,7 +57,7 @@ Palette unique : `theme/moebius.toml`, tirée de `pictures/wallpapers/moebius-nu
 | Ghostty | `terminals/ghostty/themes/moebius` |
 | Alacritty | `terminals/alacritty/themes/moebius.toml` |
 | Prompt | `zsh/starship.toml` (palette `moebius`) |
-| Applis GTK 3 et 4 | `gtk/gtk.css` (couleurs, angles droits, pas d'ombre) |
+| Applis GTK 3 et 4 | `gtk/gtk.css` (couleurs, angles droits, ni ombre ni contour) |
 | Firefox | `firefox/user.js`, suit les couleurs GTK (nom du profil à adapter dans `bombadil.toml`) |
 | Claude Desktop | `claude/themes/moebius.jsonc`, activé par `theme/apply.sh` |
 | GNOME (barre, menus, notifications) | `gnome/shell.css` et `theme/gnome-shell.py`, qui reteinte le style de la version installée |

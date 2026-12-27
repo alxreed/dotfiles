@@ -1,12 +1,12 @@
 /* Règles propres au thème, ajoutées par theme/gnome-shell.py après le style GNOME teinté */
 
-/* Menus : même fond que la barre et le terminal, coins droits et sans ombre comme les fenêtres */
+/* Menus : même fond que la barre et le terminal, coins droits, sans ombre ni contour comme les fenêtres */
 .popup-menu-content, .candidate-popup-content,
 .quick-settings, .datemenu-popover {
   border-radius: 0;
   box-shadow: none;
   background-color: {{ base }};
-  border-color: {{ overlay }};
+  border-color: transparent;
   color: {{ text }};
 }
 
