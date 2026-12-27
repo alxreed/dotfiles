@@ -1,0 +1,31 @@
+[colors.primary]
+background = "{{ base }}"
+foreground = "{{ text }}"
+
+[colors.cursor]
+cursor = "{{ text }}"
+text = "{{ base }}"
+
+[colors.selection]
+background = "{{ overlay }}"
+text = "{{ text }}"
+
+[colors.normal]
+black = "{{ overlay }}"
+red = "{{ red }}"
+green = "{{ green }}"
+yellow = "{{ yellow }}"
+blue = "{{ blue }}"
+magenta = "{{ magenta }}"
+cyan = "{{ cyan }}"
+white = "{{ subtext }}"
+
+[colors.bright]
+black = "{{ muted }}"
+red = "{{ bright_red }}"
+green = "{{ bright_green }}"
+yellow = "{{ bright_yellow }}"
+blue = "{{ bright_blue }}"
+magenta = "{{ bright_magenta }}"
+cyan = "{{ bright_cyan }}"
+white = "{{ text }}"

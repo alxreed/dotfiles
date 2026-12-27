@@ -1,0 +1,32 @@
+# Palette unique, tirée de pictures/wallpapers/moebius-nuit.png.
+# Utilisée par ghostty, alacritty, starship et GTK ({{ nom }} dans les templates).
+# Après modification : bombadil link -p arch
+
+# Fonds anthracite (encre des contours)
+base = "#17171b"
+surface = "#1f1f25"
+overlay = "#2a2b33"
+muted = "#7c8194"
+
+# Textes (feuillage rose pâle, brume)
+text = "#e1d5d8"
+subtext = "#a6aeb8"
+
+# Accent : identique à l'accent « slate » de GNOME
+accent = "#6f8396"
+
+# Couleurs
+red = "#d9816f"
+orange = "#d99a6c"
+yellow = "#d6c47a"
+green = "#a3bd8c"
+cyan = "#8fbcb8"
+blue = "#8aa6cc"
+magenta = "#b795ab"
+
+bright_red = "#e89c8c"
+bright_yellow = "#e6d796"
+bright_green = "#bcd3a7"
+bright_cyan = "#b9d6d4"
+bright_blue = "#a9c0df"
+bright_magenta = "#d0b1c5"
