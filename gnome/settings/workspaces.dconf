@@ -1,11 +1,8 @@
-# 5 workspaces fixes, une app par workspace, Super+N pour naviguer
+# Workspaces dynamiques, une app par workspace, Super+N pour naviguer
 # Répartition des apps et hot-keys du dock : extensions.dconf
 
 [org/gnome/mutter]
-dynamic-workspaces=false
-
-[org/gnome/desktop/wm/preferences]
-num-workspaces=5
+dynamic-workspaces=true
 
 [org/gnome/shell/keybindings]
 switch-to-application-1=@as []

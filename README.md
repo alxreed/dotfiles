@@ -42,7 +42,7 @@
 | `gnome/extensions.txt` | extensions activées et leur source (paquet, AUR compris, ou extensions.gnome.org) |
 | `gnome/settings/extensions.dconf` | réglages des extensions : dock, barre masquée, répartition des apps |
 | `gnome/settings/appearance.dconf` | ce qui se règle dans GNOME Tweaks : thème, icônes, curseur, polices, boutons de fenêtre |
-| `gnome/settings/workspaces.dconf` | 5 workspaces fixes, `Super+1…5` pour y aller, `Super+Shift+1…5` pour y envoyer la fenêtre |
+| `gnome/settings/workspaces.dconf` | workspaces dynamiques, `Super+1…5` pour y aller, `Super+Shift+1…5` pour y envoyer la fenêtre |
 | `gnome/settings/system.dconf` | clavier, `Ctrl+Alt+T`, favoris du dock, alimentation |
 | `gnome/shell.css` | barre du haut en trois îlots et fond des menus (appliqué par `theme/apply.sh`) |
 | `gnome/autostart/` | Firefox, Ghostty, Claude et Discord au démarrage (lié par bombadil) |
