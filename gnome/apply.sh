@@ -25,6 +25,9 @@ while read -r uuid source; do
   gnome-extensions enable "$uuid" || echo "Pas encore active : $uuid"
 done < <(grep -v '^#' "$dir/extensions.txt")
 
+# Le flou va à l'encontre du thème à plat (erreur ignorée si l'extension n'est pas installée)
+gnome-extensions disable blur-my-shell@aunetx 2>/dev/null || true
+
 for f in "$dir"/settings/*.dconf; do
   grep -v '^#' "$f" | dconf load /
 done
