@@ -39,7 +39,7 @@
 - Firefox, Ghostty, Claude et Discord au démarrage (`gnome/autostart`, liés fichier par fichier par `bombadil link -p arch`)
 - Workspaces, raccourcis et apparence : `./gnome/apply.sh` (dconf, non géré par bombadil)
 - Barre du haut cachée automatiquement : extension [Hide Top Bar](https://extensions.gnome.org/extension/545/hide-top-bar/), à installer à la main (écran principal seulement)
-- Barre du haut sur tous les écrans : extension [Multi Monitor Bar](https://extensions.gnome.org/extension/8773/multi-monitor-bar/), à installer à la main
+- Barre du haut sur tous les écrans : extension [Top Bar All Monitors](https://extensions.gnome.org/extension/10094/top-bar-all-monitors/), à installer à la main
 
 ### Thème Moebius (profil arch)
 - Palette unique : `theme/moebius.toml`, tirée de `pictures/wallpapers/moebius-nuit.png`
