@@ -18,7 +18,7 @@ The repo must live at `~/code/alxreed/dotfiles` (`dotfiles_dir` in `bombadil.tom
 |---|---|---|
 | `agicap` | macOS work laptop | Homebrew, cmux terminal, `macos/Brewfile` |
 | `arch`, `ubuntu` | Linux | both extend `linux` (sway, niri, waybar, ...) via `extra_profiles` |
-| `arch` | Arch + GNOME | GNOME autostart in `gnome/autostart`; workspaces/shortcuts/appearance (dconf) applied with `gnome/apply.sh`; colors come from `theme/moebius.toml` (bombadil vars) |
+| `arch` | Arch + GNOME | GNOME autostart in `gnome/autostart`; extensions (`gnome/extensions.txt`) and dconf settings (`gnome/settings/`) applied with `gnome/apply.sh`; colors come from `theme/moebius.toml` (bombadil vars), applied with `theme/apply.sh` |
 
 ## Conventions
 

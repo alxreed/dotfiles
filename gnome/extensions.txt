@@ -1,0 +1,9 @@
+# Extensions activées par apply.sh : <uuid> <source>
+# source = paquet pacman, ou « ego » pour extensions.gnome.org
+appindicatorsupport@rgcjonas.gmail.com                          gnome-shell-extension-appindicator
+auto-move-windows@gnome-shell-extensions.gcampax.github.com     gnome-shell-extensions
+caffeine@patapon.info                                           gnome-shell-extension-caffeine
+clipboard-indicator@tudmotu.com                                 gnome-shell-extension-clipboard-indicator
+dash-to-dock@micxgx.gmail.com                                   gnome-shell-extension-dash-to-dock
+hidetopbar@mathieu.bidon.ca                                     ego
+user-theme@gnome-shell-extensions.gcampax.github.com            gnome-shell-extensions
